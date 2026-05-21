@@ -1,6 +1,3 @@
-
-
-```markdown
 # Desafio Itaú - API de Transações e Estatísticas
 
 Este projeto é uma implementação e estudo prático baseado no desafio técnico original disponível em [rafaellins-itau/desafio-itau-vaga-99-junior](https://github.com/rafaellins-itau/desafio-itau-vaga-99-junior). A API tem como objetivo o processamento de transações financeiras e a disponibilização de estatísticas em tempo real, operando estritamente em memória com alta performance e consistência thread-safe.
@@ -46,5 +43,3 @@ O endpoint de estatísticas retorna um JSON contendo:
 
 ---
 O projeto foi desenvolvido estritamente para fins de estudo, prática de concorrência/memória em Java 21 e desafio pessoal.
-
-```
